@@ -1,0 +1,6 @@
+{
+    "name": "aldrinpc/service_system_admin",
+    "require": {
+        "google/apiclient": "^1.1"
+    }
+}
